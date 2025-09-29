@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1756289402 source:/home/apdy/Documents/exercice/main.c
+	<stdio.h>
+	<stdlib.h>
+
